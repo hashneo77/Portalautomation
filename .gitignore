@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build output
+dist/
+build/
+.next/
+*.egg-info/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*service-account*.json
+sa-key.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+!*.key.example
+
+# Firebase
+.firebase/
+
+# Expo / React Native
+.expo/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
